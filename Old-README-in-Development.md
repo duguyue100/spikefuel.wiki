@@ -493,7 +493,7 @@ Below are few examples (Old, _new refined examples are coming_)
 |__bag (mismatched)__                 |__bolt1 (matches well)__                            |
 |[[/data/bag-dvs-bounded.gif]]        |[[/data/bolt1-dvs-bounded.gif]]                     |
 |__gymnastics3 (matches well)__       |__singer1 (no detail info at last)__                |
-|[[/data/gymnastics3-dvs-bounded.gif]]|[[/data/singer1-dvs-bounded.gif)]]                  |
+|[[/data/gymnastics3-dvs-bounded.gif]]|[[/data/singer1-dvs-bounded.gif]]                   |
 |                                     |                                                    |
 |__Tracking Dataset__                 |                                                    |
 |__girl__                             |__person part occluded__                            |
