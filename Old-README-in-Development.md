@@ -141,9 +141,9 @@ as you did in Mac OS X._
 
 Now you should be able to see events like this:
 
-|DVS Events Example                                |
-|:------------------------------------------------:|
-|![DVS events example](/data/dvs-event-example.png)|
+|DVS Events Example             |
+|:-----------------------------:|
+|[[/data/dvs-event-example.png]]|
 
 ### On Basic Technical Specs of DAViS240B
 
@@ -316,18 +316,18 @@ scale the image flexibly without losing the position of the point.
 The disadvantage is rather obvious. DVS has to be positioned carefully to cover
 the full region of the display.
 
-   |                                                             |
-   |:-----------------------------------------------------------:|
-   |__Bag__                                                      |
-   |Original bounded image                                       |
-   |![bag-bounded original](/data/bag-bounded-original.png)      |
-   |Bounded resized image                                        |
-   |![bag-bounded resized](/data/bag-bounded-resized.png)        |
-   |__Leaves__                                                   |
-   |Original bounded image                                       |
-   |![leaves-bounded original](/data/leaves-bounded-original.png)|
-   |Bounded resized image                                        |
-   |![leaves-bounded resized](/data/leaves-bounded-resized.png)  |
+   |                                     |
+   |:-----------------------------------:|
+   |__Bag__                              |
+   |Original bounded image               |
+   |[[/data/bag-bounded-original.png]])  |
+   |Bounded resized image                |
+   |[[/data/bag-bounded-resized.png]]    |
+   |__Leaves__                           |
+   |Original bounded image               |
+   |[[/data/leaves-bounded-original.png]]|
+   |Bounded resized image                |
+   |[[/data/leaves-bounded-resized.png]] |
 
 2. The second way needs more time to collect the data, however, it's more
 flexible on the experiment condition, as long as the image is fully framed by
@@ -353,10 +353,10 @@ It is sometimes easier to query data from datasets with some basic info.
 + `num_frames`: a hand-coded respective number of frames for each sequences in
 a ordered list.
 
-|                                                        |                                                        |
-|:------------------------------------------------------:|:------------------------------------------------------:|
-|__Bag__                                                 |__Bolt2__                                               |
-|![bag bounded example](/data/bag-bounded-example.gif)   |![bolt2 bounded example](/data/bolt-bounded-example.gif)|
+|                                 |                                  |
+|:-------------------------------:|:--------------------------------:|
+|__Bag__                          |__Bolt2__                         |
+|[[/data/bag-bounded-example.gif]]|[[/data/bolt-bounded-example.gif]]|
 
 #### Tracking Dataset
 
@@ -376,10 +376,10 @@ The attributes are:
 __WARNING:__  In primary category `BoBot`, the number of frames of each secondary category has 1 additional frames than proposed. You can drop the last frame.
 Due to this fact, I dropped the last frame during the generation of statistics
 
-|                                                             |                                      |
-|:-----------------------------------------------------------:|:------------------------------------:|
-|__Person Part Occluded__                                     |__Cliff Dive 2__                      |
-|![person part occluded](/data/Vid_E_person_part_occluded.gif)|![cliff dive 2](/data/cliff-dive2.gif)|
+|                                        |                         |
+|:--------------------------------------:|:-----------------------:|
+|__Person Part Occluded__                |__Cliff Dive 2__         |
+|[[/data/Vid_E_person_part_occluded.gif]]|[[/data/cliff-dive2.gif]]|
 
 #### UCF-50
 
@@ -390,10 +390,10 @@ The attributes are:
 + `[class_name]`: there are 50 lists that contains video names of the dataset.
 Each list is named as its class name. E.g. `BaseballPitch`, `Basketball`, etc.
 
-|                                                         |                                                         |
-|:-------------------------------------------------------:|:-------------------------------------------------------:|
-|__BaseballPitch Group 3 Clip 4__                         |__HorseRace Group 3 Clip 5__                             |
-|![BaseBallPitch 3 4](/data/v_BaseballPitch_g03_c04.gif)  |![HorseRace 3 5](/data/v_HorseRace_g03_c05.gif)          |
+|                                     |                                 |
+|:-----------------------------------:|:-------------------------------:|
+|__BaseballPitch Group 3 Clip 4__     |__HorseRace Group 3 Clip 5__     |
+|[[/data/v_BaseballPitch_g03_c04.gif]]|[[/data/v_HorseRace_g03_c05.gif]]|
 
 
 #### UCF-101
@@ -405,10 +405,10 @@ The attributes are:
 + `[class_name]`: there are 101 lists that contains video names of the dataset.
 Each list is named as its class name. E.g. `ApplyEyeMakeup`, `BlowDryHair`, etc.
 
-|                                                         |                                                         |
-|:-------------------------------------------------------:|:-------------------------------------------------------:|
-|__ApplyEyeMakeup Group 4 Clip 3__                        |__CricketBowling Group 1 Clip 2__                        |
-|![ApplyEyeMakeup 4 3](/data/v_ApplyEyeMakeup_g04_c03.gif)|![CricketBowling 1 2](/data/v_CricketBowling_g01_c02.gif)|
+|                                      |                                      |
+|:------------------------------------:|:------------------------------------:|
+|__ApplyEyeMakeup Group 4 Clip 3__     |__CricketBowling Group 1 Clip 2__     |
+|[[/data/v_ApplyEyeMakeup_g04_c03.gif]]|[[/data/v_CricketBowling_g01_c02.gif]]|
 
 #### Caltech-256
 
@@ -420,14 +420,14 @@ The attributes are:
 + `[class_name]`: there are 257 lists that contains image names of the dataset.
 Each list is named as its class name. E.g. `001.ak47`, `005.baseball-glove`, etc.
 
-|                                                     |
-|:---------------------------------------------------:|
-|__Fireworks No. 19__                                 |
-|![fireworks 19](/data/fireworks_073_0019.jpg)        |
-|__Mountain bike No. 28__                             |
-|![mountain bike 28](/data/mountain_bike_146_0028.jpg)|
-|__Theodolite No. 33__                                |
-|![theodolite 33](/data/theodolite_219_0033.jpg)      |
+|                                    |
+|:----------------------------------:|
+|__Fireworks No. 19__                |
+|[[/data/fireworks_073_0019.jpg]]    |
+|__Mountain bike No. 28__            |
+|[[/data/mountain_bike_146_0028.jpg]]|
+|__Theodolite No. 33__               |
+|[[/data/theodolite_219_0033.jpg]]   |
 
 #### STL-10
 
@@ -487,17 +487,17 @@ give wrong event locations. Bounding box generation is generally good for Tracki
 
 Below are few examples (Old, _new refined examples are coming_)
 
-|                                                                     |                                                                                             |
-|:-------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------:|
-|__VOT Challenge 2015__                                               |                                                                                             |
-|__bag (mismatched)__                                                 |__bolt1 (matches well)__                                                                     |
-|![bag dvs bounded example](/data/bag-dvs-bounded.gif)                |![bolt1 dvs bounded example](/data/bolt1-dvs-bounded.gif)                                    |
-|__gymnastics3 (matches well)__                                       |__singer1 (no detail info at last)__                                                         |
-|![gymnastics3 dvs bounded example](/data/gymnastics3-dvs-bounded.gif)|![singer1 dvs bounded example](/data/singer1-dvs-bounded.gif)                                |
-|                                                                     |                                                                                             |
-|__Tracking Dataset__                                                 |                                                                                             |
-|__girl__                                                             |__person part occluded__                                                                     |
-|![girl dvs bounded example](/data/girl-dvs-bounded.gif)              |![person part occluded dvs bounded example](/data/Vid_E_person_part_occluded-dvs-bounded.gif)|
+|                                     |                                                    |
+|:-----------------------------------:|:--------------------------------------------------:|
+|__VOT Challenge 2015__               |                                                    |
+|__bag (mismatched)__                 |__bolt1 (matches well)__                            |
+|[[/data/bag-dvs-bounded.gif]]        |[[/data/bolt1-dvs-bounded.gif]]                     |
+|__gymnastics3 (matches well)__       |__singer1 (no detail info at last)__                |
+|[[/data/gymnastics3-dvs-bounded.gif]]|[[/data/singer1-dvs-bounded.gif)]]                  |
+|                                     |                                                    |
+|__Tracking Dataset__                 |                                                    |
+|__girl__                             |__person part occluded__                            |
+|[[/data/girl-dvs-bounded.gif]]       |[[/data/Vid_E_person_part_occluded-dvs-bounded.gif]]|
 
 
 ### On Creating HDF5 Dataset
